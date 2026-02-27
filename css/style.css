@@ -204,7 +204,7 @@ img{ max-width:100%; display:block; }
   padding: 56px 26px;
   background:
     linear-gradient(180deg, rgba(0,0,0,.55), rgba(0,0,0,.70)),
-    url("img/hero-paris.jpg") center/cover no-repeat;
+    url("img/hero-paris.jpg") center top/cover no-repeat;
 }
 
 .card-media{
@@ -243,12 +243,54 @@ img{ max-width:100%; display:block; }
 
 .gallery-grid img{
   width:100%;
-  height: 120px;
+  height: 140px;
   object-fit: cover;
+  object-position: center top; /* focus sur la tête */
   display:block;
+  cursor: pointer;
+  transition: transform .3s ease;
+}
+
+.gallery-grid img:hover{
+  transform: scale(1.05);
 }
 
 @media (max-width: 920px){
   .gallery-grid{ grid-template-columns: repeat(2, minmax(0,1fr)); }
   .gallery-grid img{ height: 110px; }
+}
+
+.hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top; /* focus têtes */
+}
+
+/* --- Lightbox --- */
+.lightbox{
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,.92);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+.lightbox-img{
+  max-width: 90%;
+  max-height: 85%;
+  object-fit: contain; /* image complète */
+  border-radius: 16px;
+  box-shadow: 0 30px 80px rgba(0,0,0,.7);
+}
+
+.lightbox-close{
+  position: absolute;
+  top: 25px;
+  right: 40px;
+  font-size: 40px;
+  color: white;
+  cursor: pointer;
 }
