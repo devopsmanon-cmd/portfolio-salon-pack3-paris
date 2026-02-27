@@ -1,82 +1,89 @@
-<!DOCTYPE html>
+﻿<!doctype html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Contact salon de coiffure &agrave; PARIS - Salon &Eacute;l&eacute;gance</title>
-  <meta name="description" content="Contactez Salon &Eacute;l&eacute;gance &agrave; PARIS. Adresse, horaires, t&eacute;l&eacute;phone, email et carte Google pour nous trouver rapidement." />
-  <meta name="robots" content="index, follow" />
-  <meta property="og:title" content="Salon &Eacute;l&eacute;gance - Contact &agrave; PARIS" />
-  <meta property="og:description" content="Brushing, coloration, soins, coupe. R&eacute;servation simple. D&eacute;couvrez nos avis et notre galerie." />
-  <meta property="og:type" content="website" />
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Réserver | Salon Élégance Paris</title>
+  <meta name="description" content="Contact et réservation Salon Élégance à Paris. Demandez un créneau ou un devis." />
   <link rel="stylesheet" href="css/style.css" />
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-XXXXXXXXXX');
-  </script>
 </head>
 <body>
-<header class="header">
-  <div class="container nav">
-    <a class="logo" href="index.html">Salon &Eacute;l&eacute;gance</a>
 
-    <nav class="menu" aria-label="Navigation principale">
+<header class="header">
+  <div class="container header-inner">
+    <a class="logo" href="index.html"><span class="logo-badge"></span><span>Salon Élégance</span></a>
+    <nav class="nav">
       <a href="index.html">Accueil</a>
       <a href="services.html">Services</a>
-      <a href="a-propos.html">&Agrave; propos</a>
+      <a href="salon-coiffure-paris.html">Le salon</a>
+      <a href="avis-clients.html">Avis</a>
       <a href="galerie.html">Galerie</a>
-      <a class="btn" href="contact.html">R&eacute;server</a>
+      <a class="btn" href="contact.html">Réserver</a>
     </nav>
   </div>
 </header>
 
-<section class="section">
+<main class="main">
   <div class="container">
-    <h1>Contact - Salon &Eacute;l&eacute;gance &agrave; PARIS</h1>
-    <div class="grid-2">
-      <div class="card">
-        <div class="card-body">
-          <h2>Coordonn&eacute;es</h2>
-          <p><strong>Adresse :</strong> 15 Rue Exemple, 75011 PARIS</p>
-          <p><strong>T&eacute;l&eacute;phone :</strong> 06 00 00 00 00</p>
-          <p><strong>Horaires :</strong> Lun-Sam - 9h-19h</p>
-          <a class="btn btn-solid" href="mailto:contact@salon-elegance.fr">Envoyer un email</a>
-        </div>
-      </div>
 
-      <div class="card">
-        <div class="card-body">
-          <h2>Nous trouver</h2>
-          <div class="map">
-            <iframe
-              src="https://www.google.com/maps?q=PARIS&output=embed"
-              width="100%" height="300" style="border:0;"
-              loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    <section class="hero">
+      <p class="kicker">CONTACT • PARIS</p>
+      <h1>Réserver un rendez-vous</h1>
+      <p class="subtitle">Indiquez votre prestation, vos disponibilités, et on vous répond rapidement.</p>
+    </section>
+
+    <section class="card">
+      <h2>Formulaire (démo)</h2>
+
+      <form action="#" method="post" class="grid" style="margin-top:12px">
+        <div class="grid grid-2">
+          <div>
+            <label>Nom</label><br/>
+            <input required style="width:100%; margin-top:6px; padding:12px; border-radius:12px; border:1px solid rgba(255,255,255,.12); background:rgba(255,255,255,.06); color:white;" />
+          </div>
+          <div>
+            <label>Email</label><br/>
+            <input required type="email" style="width:100%; margin-top:6px; padding:12px; border-radius:12px; border:1px solid rgba(255,255,255,.12); background:rgba(255,255,255,.06); color:white;" />
           </div>
         </div>
-      </div>
-    </div>
+
+        <div class="grid grid-2">
+          <div>
+            <label>Prestation</label><br/>
+            <select style="width:100%; margin-top:6px; padding:12px; border-radius:12px; border:1px solid rgba(255,255,255,.12); background:rgba(255,255,255,.06); color:white;">
+              <option>Brushing</option>
+              <option>Coloration</option>
+              <option>Balayage</option>
+              <option>Soins capillaires</option>
+            </select>
+          </div>
+          <div>
+            <label>Disponibilités</label><br/>
+            <input placeholder="Ex: samedi 15h" style="width:100%; margin-top:6px; padding:12px; border-radius:12px; border:1px solid rgba(255,255,255,.12); background:rgba(255,255,255,.06); color:white;" />
+          </div>
+        </div>
+
+        <div>
+          <label>Message</label><br/>
+          <textarea rows="5" style="width:100%; margin-top:6px; padding:12px; border-radius:12px; border:1px solid rgba(255,255,255,.12); background:rgba(255,255,255,.06); color:white;"></textarea>
+        </div>
+
+        <button class="btn" type="submit">Envoyer ma demande</button>
+        <p class="small">Démo : ce formulaire n’envoie pas réellement de message.</p>
+      </form>
+    </section>
+
   </div>
-</section>
+</main>
 
 <footer class="footer">
   <div class="container">
-    <div class="links">
-      <a href="mentions-legales.html">Mentions l&eacute;gales</a>
-      <a href="confidentialite.html">Politique de confidentialit&eacute;</a>
-    </div>
-    <p style="margin-top:12px; opacity:.7;">
-      &copy; <span id="year"></span> Salon &Eacute;l&eacute;gance - Paris
-    </p>
+    <a href="mentions-legales.html">Mentions légales</a>
+    <span> • </span>
+    <a href="confidentialite.html">Politique de confidentialité</a>
+    <p class="small">Projet fictif réalisé à des fins de démonstration — Portfolio Manon</p>
   </div>
 </footer>
 
-<script>
-  document.getElementById("year").textContent = new Date().getFullYear();
-</script>
 </body>
 </html>
