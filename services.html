@@ -1,81 +1,134 @@
 ﻿<!doctype html>
 <html lang="fr">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Prestations coiffure à Paris | Salon Élégance</title>
-  <meta name="description" content="Découvrez nos prestations coiffure à Paris : brushing, coloration, balayage, soins capillaires. Pages dédiées par service." />
-  <link rel="stylesheet" href="css/style.css" />
+  <meta name="description" content="Découvrez nos prestations à Paris : brushing, coloration, balayage, soins capillaires. Conseils personnalisés, rendu premium et réservation en ligne.">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-  <header class="header">
-    <div class="container header-inner">
-      <a class="logo" href="index.html"><span class="logo-badge"></span><span>Salon Élégance</span></a>
-      <nav class="nav">
+  <!-- NAV (garde ton header actuel si tu en as déjà un) -->
+  <header class="topbar">
+    <div class="container" style="display:flex;justify-content:space-between;align-items:center;padding:14px 0;">
+      <a href="index.html" style="display:flex;align-items:center;gap:10px;text-decoration:none;">
+        <span style="width:18px;height:18px;border-radius:6px;background:#d8c04a;display:inline-block;"></span>
+        <strong>Salon Élégance</strong>
+      </a>
+      <nav style="display:flex;gap:16px;align-items:center;">
         <a href="index.html">Accueil</a>
-        <a href="services.html">Services</a>
-        <a href="salon-coiffure-paris.html">Le salon</a>
+        <a href="services.html"><strong>Services</strong></a>
+        <a href="le-salon.html">Le salon</a>
+        <a href="salon-coiffure-paris.html">Salon Paris</a>
         <a href="avis-clients.html">Avis</a>
         <a href="galerie.html">Galerie</a>
-        <a class="btn" href="contact.html">Réserver</a>
+        <a href="contact.html" class="btn">Réserver</a>
       </nav>
     </div>
   </header>
 
-  <main class="main">
+  <main class="section">
     <div class="container">
+      <p class="kicker">Salon Élégance · Paris</p>
+      <h1 class="h1">Nos prestations à Paris</h1>
+      <p class="lead">Des prestations premium, pensées pour un rendu naturel, durable et élégant. Chaque service est détaillé avec conseils, étapes, tarifs indicatifs et FAQ.</p>
 
-      <section class="hero">
-        <p class="kicker">SERVICES • PARIS</p>
-        <h1>Prestations coiffure à Paris</h1>
-        <p class="subtitle">
-          Chaque prestation a sa page dédiée (SEO + détails + conseils). Choisissez puis réservez.
-        </p>
-        <div class="hero-actions">
-          <a class="btn" href="contact.html">Réserver</a>
-          <a class="btn btn-outline" href="faq.html">Voir la FAQ</a>
+      <div class="service-cards" style="margin-top:18px;">
+        <!-- Brushing -->
+        <article class="service-card">
+          <div class="service-card__media">
+            <img src="img/femme-blonde-brushing-ondulations-montreuil.png" alt="Brushing à Paris - cheveux ondulés">
+          </div>
+          <div class="service-card__content">
+            <h3>Brushing</h3>
+            <p>Finition naturelle ou glamour, tenue longue durée.</p>
+            <div class="cta-row">
+              <a class="btn" href="services/brushing-paris.html">Découvrir</a>
+              <a class="btn btn-outline" href="contact.html">Réserver</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Coloration -->
+        <article class="service-card">
+          <div class="service-card__media">
+            <img src="img/femme-noire-cheveux-naturels-montreuil.png" alt="Coloration à Paris - résultat brillant">
+          </div>
+          <div class="service-card__content">
+            <h3>Coloration</h3>
+            <p>Couleurs lumineuses, protection et conseils personnalisés.</p>
+            <div class="cta-row">
+              <a class="btn" href="services/coloration-paris.html">Découvrir</a>
+              <a class="btn btn-outline" href="contact.html">Réserver</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Balayage -->
+        <article class="service-card">
+          <div class="service-card__media">
+            <img src="img/balayage-montlhery.png" alt="Balayage à Paris - effet soleil">
+          </div>
+          <div class="service-card__content">
+            <h3>Balayage</h3>
+            <p>Effet soleil, fondu parfait, rendu haut de gamme.</p>
+            <div class="cta-row">
+              <a class="btn" href="services/balayage-paris.html">Découvrir</a>
+              <a class="btn btn-outline" href="contact.html">Réserver</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Soins -->
+        <article class="service-card">
+          <div class="service-card__media">
+            <img src="img/outils-coiffure-montlhery.png" alt="Soins capillaires à Paris - diagnostic et routine">
+          </div>
+          <div class="service-card__content">
+            <h3>Soins capillaires</h3>
+            <p>Diagnostic + routine adaptée : nutrition, réparation, brillance.</p>
+            <div class="cta-row">
+              <a class="btn" href="services/soins-capillaires-paris.html">Découvrir</a>
+              <a class="btn btn-outline" href="contact.html">Réserver</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <section class="section">
+        <div class="card">
+          <h2 style="margin:0 0 8px;">Besoin d’un conseil avant de réserver ?</h2>
+          <p style="opacity:.9;margin:0 0 12px;">On te propose un diagnostic rapide (type de cheveux, objectif, entretien) et on te recommande le service le plus adapté.</p>
+          <div class="cta-row">
+            <a class="btn" href="contact.html">Réserver / Contacter</a>
+            <a class="btn btn-outline" href="salon-coiffure-paris.html">Salon de coiffure Paris</a>
+          </div>
         </div>
       </section>
 
-      <h2 class="section-title">Nos prestations</h2>
-      <section class="grid grid-2">
-        <article class="card">
-          <h3>Brushing à Paris</h3>
-          <p>Tenue, volume, finition. Adapté à votre texture.</p>
-          <p style="margin-top:10px"><a class="btn btn-outline" href="services/brushing-paris.html">Voir la page</a></p>
-        </article>
-
-        <article class="card">
-          <h3>Coloration à Paris</h3>
-          <p>Couleur sur-mesure, brillance, protection.</p>
-          <p style="margin-top:10px"><a class="btn btn-outline" href="services/coloration-paris.html">Voir la page</a></p>
-        </article>
-
-        <article class="card">
-          <h3>Balayage à Paris</h3>
-          <p>Fondu premium, effet soleil, rendu naturel.</p>
-          <p style="margin-top:10px"><a class="btn btn-outline" href="services/balayage-paris.html">Voir la page</a></p>
-        </article>
-
-        <article class="card">
-          <h3>Soins capillaires à Paris</h3>
-          <p>Hydratation, réparation, routine adaptée.</p>
-          <p style="margin-top:10px"><a class="btn btn-outline" href="services/soins-capillaires-paris.html">Voir la page</a></p>
-        </article>
-      </section>
-
+      <p class="inline-links">
+        <a href="index.html">← Retour accueil</a>
+        <a href="galerie.html">Voir la galerie</a>
+        <a href="avis-clients.html">Lire les avis</a>
+      </p>
     </div>
   </main>
 
-  <footer class="footer">
-    <div class="container">
-      <a href="mentions-legales.html">Mentions légales</a>
-      <span> • </span>
+  <footer class="section">
+    <div class="container" style="opacity:.85;">
+      <a href="mentions-legales.html">Mentions légales</a> ·
       <a href="confidentialite.html">Politique de confidentialité</a>
-      <p class="small">Projet fictif réalisé à des fins de démonstration — Portfolio Manon</p>
+      <div style="margin-top:8px;">© <span id="year"></span> Salon Élégance · Paris</div>
     </div>
   </footer>
 
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
 </body>
 </html>
+
+
+
+

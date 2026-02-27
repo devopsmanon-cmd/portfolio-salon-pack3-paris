@@ -1,73 +1,164 @@
 ﻿<!doctype html>
 <html lang="fr">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Soins capillaires à Paris | Salon Élégance</title>
-  <meta name="description" content="Soins capillaires à Paris : hydratation, réparation et routine personnalisée pour des cheveux plus forts et brillants." />
-  <link rel="stylesheet" href="../css/style.css" />
+  <meta name="description" content="Soins capillaires à Paris : diagnostic, hydratation, nutrition, réparation, brillance. Routine sur mesure et conseils d’entretien. Réservation en ligne.">
+  <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
-<header class="header">
-  <div class="container header-inner">
-    <a class="logo" href="../index.html"><span class="logo-badge"></span><span>Salon Élégance</span></a>
-    <nav class="nav">
+
+<header class="topbar">
+  <div class="container" style="display:flex;justify-content:space-between;align-items:center;padding:14px 0;">
+    <a href="../index.html" style="display:flex;align-items:center;gap:10px;text-decoration:none;">
+      <span style="width:18px;height:18px;border-radius:6px;background:#d8c04a;display:inline-block;"></span>
+      <strong>Salon Élégance</strong>
+    </a>
+    <nav style="display:flex;gap:16px;align-items:center;">
       <a href="../index.html">Accueil</a>
-      <a href="../services.html">Services</a>
-      <a href="../salon-coiffure-paris.html">Le salon</a>
+      <a href="../services.html"><strong>Services</strong></a>
+      <a href="../le-salon.html">Le salon</a>
+      <a href="../salon-coiffure-paris.html">Salon Paris</a>
       <a href="../avis-clients.html">Avis</a>
       <a href="../galerie.html">Galerie</a>
-      <a class="btn" href="../contact.html">Réserver</a>
+      <a href="../contact.html" class="btn">Réserver</a>
     </nav>
   </div>
 </header>
-<main class="main">
+
+<main class="section">
   <div class="container">
-    <section class="hero">
-      <p class="kicker">SERVICE • PARIS</p>
-      <h1>Soins capillaires à Paris</h1>
-      <p class="subtitle">Des protocoles adaptés pour hydrater, réparer et protéger durablement la fibre.</p>
-      <div class="hero-actions">
-        <a class="btn" href="../contact.html">Réserver</a>
-        <a class="btn btn-outline" href="../services.html">Retour aux services</a>
+
+    <div class="service-hero">
+      <div class="service-hero__media">
+        <img src="../img/outils-coiffure-montlhery.png" alt="Soins capillaires à Paris - diagnostic">
+      </div>
+      <div class="service-hero__content">
+        <p class="kicker">Service · Paris</p>
+        <h1 class="h1">Soins capillaires à Paris</h1>
+        <p class="lead">Diagnostic + routine adaptée : hydratation, nutrition, réparation et brillance — pour des cheveux plus forts et plus beaux.</p>
+        <div class="badges">
+          <span class="badge">🔎 Diagnostic rapide</span>
+          <span class="badge">💧 Hydratation</span>
+          <span class="badge">🧴 Réparation</span>
+        </div>
+        <div class="cta-row">
+          <a class="btn" href="../contact.html">Réserver</a>
+          <a class="btn btn-outline" href="../services.html">Voir tous les services</a>
+        </div>
+      </div>
+    </div>
+
+    <section class="section grid-2">
+      <div class="card">
+        <h2 style="margin-top:0;">Ce qu’on traite</h2>
+        <ul>
+          <li>Cheveux secs / ternes</li>
+          <li>Pointes abîmées</li>
+          <li>Cheveux colorés / sensibilisés</li>
+          <li>Manque de douceur / frisottis</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2 style="margin-top:0;">Routine recommandée</h2>
+        <ul>
+          <li>Shampooing doux</li>
+          <li>Masque adapté 1–2x/semaine</li>
+          <li>Sérum pointes / protection chaleur</li>
+          <li>Conseils de coiffage (sans casser)</li>
+        </ul>
       </div>
     </section>
 
-    <section class="split">
-      <article class="card">
-        <h2>Déroulé de la prestation</h2>
-        <ul class="list">
-          <li>Analyse état du cheveu + besoins</li>
-          <li>Choix du protocole (hydratation / réparation)</li>
-          <li>Application et temps de pose maîtrisé</li>
-          <li>Routine d’entretien personnalisée</li>
-        </ul>
-      </article>
-      <aside class="card">
-        <h3>Infos pratiques</h3>
-        <ul class="list">
-          <li>Durée : 30 à 50 min</li>
-          <li>Résultat : cheveux plus souples et brillants</li>
-          <li>Localisation : Paris</li>
-        </ul>
-        <div style="margin-top:12px"><a class="btn" href="../contact.html">Demander un créneau</a></div>
-      </aside>
+    <section class="section">
+      <div class="card">
+        <h2 style="margin-top:0;">Tarifs indicatifs (Paris)</h2>
+        <table class="table">
+          <thead>
+            <tr><th>Prestation</th><th>Durée</th><th>À partir de</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Diagnostic + soin express</td><td>25–35 min</td><td>30 €</td></tr>
+            <tr><td>Soin profond (masque + chaleur douce)</td><td>45–60 min</td><td>55 €</td></tr>
+            <tr><td>Soin réparation (cheveux sensibilisés)</td><td>60–75 min</td><td>70 €</td></tr>
+            <tr><td>Option finition brushing</td><td>+30 min</td><td>+25 €</td></tr>
+          </tbody>
+        </table>
+        <p style="opacity:.85;margin:10px 0 0;">Prix indicatifs (portfolio). Le devis exact dépend de la longueur/épaisseur.</p>
+      </div>
     </section>
 
-    <section class="card" style="margin-top:14px">
-      <h2>Questions fréquentes</h2>
-      <p class="subtitle" style="margin:0">Pour plus de détails, consultez la FAQ.</p>
-      <p style="margin-top:10px"><a class="btn btn-outline" href="../faq.html">Voir la FAQ</a></p>
+    <section class="section faq">
+      <h2>FAQ — Soins capillaires à Paris</h2>
+      <details>
+        <summary>Quelle différence entre hydratation et nutrition ?</summary>
+        <p>L’hydratation apporte de l’eau (souplesse). La nutrition apporte des lipides (douceur, protection).</p>
+      </details>
+      <details>
+        <summary>Combien de fois faire un soin profond ?</summary>
+        <p>En général toutes les 2 à 4 semaines selon l’état des cheveux.</p>
+      </details>
+      <details>
+        <summary>Est-ce compatible avec une coloration / balayage ?</summary>
+        <p>Oui, c’est même recommandé pour prolonger la brillance et limiter la casse.</p>
+      </details>
+    </section>
+
+    <section class="section">
+      <div class="card">
+        <h2 style="margin-top:0;">Maillage interne (Pack 3)</h2>
+        <div class="inline-links">
+          <a href="../services/brushing-paris.html">Brushing à Paris</a>
+          <a href="../services/coloration-paris.html">Coloration à Paris</a>
+          <a href="../services/balayage-paris.html">Balayage à Paris</a>
+          <a href="../services.html">Toutes les prestations</a>
+          <a href="../salon-coiffure-paris.html">Salon de coiffure Paris</a>
+          <a href="../contact.html">Réserver</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="card">
+        <h2 style="margin-top:0;">Découvrir aussi</h2>
+        <p style="opacity:.9;margin-top:0;">Autres pages utiles (Paris) :</p>
+        <div class="inline-links">
+          <a href="../services.html">Toutes les prestations</a>
+          <a href="../salon-coiffure-paris.html">Salon de coiffure à Paris</a>
+          <a href="../le-salon.html">Le salon</a>
+          <a href="../avis-clients.html">Avis clients</a>
+          <a href="../galerie.html">Galerie</a>
+          <a href="../contact.html">Réserver</a>
+        </div>
+
+        <p style="opacity:.9;margin-top:12px;">Autres prestations :</p>
+        <div class="inline-links">
+          <a href="../services/brushing-paris.html">Brushing</a>
+          <a href="../services/coloration-paris.html">Coloration</a>
+          <a href="../services/balayage-paris.html">Balayage</a>
+          <a href="../services/soins-capillaires-paris.html">Soins capillaires</a>
+        </div>
+      </div>
     </section>
   </div>
 </main>
-<footer class="footer">
-  <div class="container">
-    <a href="../mentions-legales.html">Mentions légales</a>
-    <span> • </span>
+
+<footer class="section">
+  <div class="container" style="opacity:.85;">
+    <a href="../mentions-legales.html">Mentions légales</a> ·
     <a href="../confidentialite.html">Politique de confidentialité</a>
-    <p class="small">Projet fictif réalisé à des fins de démonstration — Portfolio Manon</p>
+    <div style="margin-top:8px;">© <span id="year"></span> Salon Élégance · Paris</div>
   </div>
 </footer>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
 </body>
 </html>
+
+
+
+

@@ -215,12 +215,18 @@ img{ max-width:100%; display:block; }
 }
 
 .card-media img{
-  width:100%;
+  width: 100%;
   height: 140px;
   object-fit: cover;
+  object-position: center 25%;
+  border-radius: 14px;
+  display: block;
   transform: scale(1.02);
   filter: contrast(1.05) saturate(1.05);
 }
+
+.img-top { object-position: center 15%; }
+.img-center { object-position: center; }
 
 .gallery-strip{
   margin-top: 14px;
@@ -350,3 +356,82 @@ img{ max-width:100%; display:block; }
   cursor: pointer;
   font-size: 14px;
 }
+
+/* ===== Pack 3 — Services SEO (cadrage images + sections) ===== */
+
+/* Image cards: on remonte le cadrage pour éviter de couper les têtes */
+.service-card__media img,
+.service-hero__media img,
+.gallery-grid img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 12%; /* monte le cadre => têtes visibles */
+}
+
+/* Si une photo a encore la tête coupée, tu peux créer une classe */
+.object-top { object-position: 50% 5% !important; }
+.object-center { object-position: 50% 50% !important; }
+
+/* Layout sections */
+.section { padding: 42px 0; }
+.container { width: min(1100px, 92%); margin: 0 auto; }
+
+.kicker { letter-spacing: .12em; text-transform: uppercase; opacity: .8; font-size: .85rem; }
+.h1 { font-size: clamp(28px, 3vw, 44px); line-height: 1.1; margin: 10px 0 12px; }
+.lead { opacity: .9; max-width: 70ch; }
+
+.grid-2 { display: grid; grid-template-columns: 1.2fr .8fr; gap: 20px; }
+@media (max-width: 900px){ .grid-2 { grid-template-columns: 1fr; } }
+
+.card {
+  border: 1px solid rgba(255,255,255,.12);
+  border-radius: 18px;
+  padding: 18px;
+  background: rgba(255,255,255,.04);
+  backdrop-filter: blur(6px);
+}
+
+.badges { display:flex; flex-wrap:wrap; gap:10px; margin-top:14px; }
+.badge {
+  display:inline-flex; align-items:center; gap:8px;
+  border: 1px solid rgba(255,255,255,.14);
+  border-radius: 999px;
+  padding: 8px 12px;
+  font-size: .9rem;
+  opacity: .95;
+}
+
+.service-hero { border-radius: 22px; overflow: hidden; border:1px solid rgba(255,255,255,.12); }
+.service-hero__media { height: 260px; }
+@media (max-width: 900px){ .service-hero__media{ height: 200px; } }
+
+.service-hero__content { padding: 18px; }
+
+.table { width: 100%; border-collapse: collapse; overflow:hidden; border-radius: 14px; }
+.table th, .table td { padding: 12px; border-bottom: 1px solid rgba(255,255,255,.10); text-align:left; }
+.table th { opacity: .85; font-weight: 600; }
+.table tr:last-child td { border-bottom: none; }
+
+.inline-links { display:flex; flex-wrap:wrap; gap:12px; margin-top:10px; }
+.inline-links a { text-decoration: underline; opacity: .95; }
+
+.cta-row { display:flex; gap:12px; flex-wrap:wrap; margin-top:14px; }
+
+.service-cards {
+  display:grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+@media (max-width: 900px){ .service-cards { grid-template-columns: 1fr; } }
+
+.service-card { border-radius: 18px; overflow: hidden; border:1px solid rgba(255,255,255,.12); background: rgba(255,255,255,.04); }
+.service-card__media { height: 140px; }
+.service-card__content { padding: 14px 14px 16px; }
+.service-card__content h3 { margin: 6px 0 6px; }
+.service-card__content p { opacity: .9; }
+
+.faq details { border:1px solid rgba(255,255,255,.12); border-radius: 14px; padding: 12px 14px; background: rgba(255,255,255,.03); }
+.faq details + details { margin-top: 10px; }
+.faq summary { cursor:pointer; font-weight: 600; }
+.faq p { margin: 10px 0 0; opacity:.9; }
