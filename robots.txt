@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.eclatmixte.fr/sitemap.xml
+Sitemap: https://devopsmanon-cmd.github.io/portfolio-salon-pack3-paris/sitemap.xml
